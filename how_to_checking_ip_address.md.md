@@ -4,4 +4,4 @@
 $ ip addr show
 
 ```
-![Alt text](https://github.com/YYMofROK/howtocentosuse/master/img/1.png)
+![Alt text](https://github.com/YYMofROK/howtocentosuse/raw/master/img/1.png)
